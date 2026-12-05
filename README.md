@@ -2,7 +2,7 @@
  
 An interactive Excel dashboard analysing 1,499 e-commerce orders across India (Jan 2024 – Mar 2026) to understand sales trends, product performance, regional revenue, customer segments, and order outcomes.
  
-![Dashboard](images/dashboard.png)
+![Dashboard](images/dashboard.PNG)
  
 ---
  
@@ -94,11 +94,19 @@ Checks carried out on the dataset:
  
 > Note: the monthly trend groups sales by month number across 2024, 2025, and the first few days of 2026, so it shows overall seasonality rather than a single-year trend.
  
-## Dashboard Preview
- 
-![Dashboard](images/dashboard.png)
- 
-![Charts and KPIs](images/charts_and_kpis.png)
+![Dashboard](images/dashboard.PNG)
+
+### Charts
+
+![Monthly Sales](images/monthly_sales.PNG)
+
+![Sales by Category](images/sales_category.PNG)
+
+![Sales by Region](images/sales_region.PNG)
+
+![Top 10 Products](images/top_products.PNG)
+
+![Order Status](images/order_status.PNG)
  
 ## Tools Used
  
